@@ -1,0 +1,16 @@
+name = "finitecorners"
+keywords = ["math"]
+defaultTargets = ["FiniteCorners"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "FiniteCorners"

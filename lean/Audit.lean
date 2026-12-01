@@ -1,0 +1,37 @@
+import FiniteCorners
+
+#print axioms FiniteCorners.CornerFreeGroup
+#print axioms FiniteCorners.ballPairsSet
+#print axioms FiniteCorners.beats_funsearch_f2
+#print axioms FiniteCorners.beats_funsearch_f3
+#print axioms FiniteCorners.bernoulli_sub
+#print axioms FiniteCorners.card_cosetBall_le_vol
+#print axioms FiniteCorners.card_intBallPairs_ge
+#print axioms FiniteCorners.collision_gives_coset_ker
+#print axioms FiniteCorners.cosetBall
+#print axioms FiniteCorners.exists_cornerFreeGroup_of_intBall
+#print axioms FiniteCorners.f2_corners_rate_main
+#print axioms FiniteCorners.f3_corners_rate_main
+#print axioms FiniteCorners.fiber_sum_compat
+#print axioms FiniteCorners.finite_corners_main
+#print axioms FiniteCorners.goodPairsMod
+#print axioms FiniteCorners.intBall
+#print axioms FiniteCorners.intBallPairs
+#print axioms FiniteCorners.intToEuclid
+#print axioms FiniteCorners.int_emod_eq_of_zmod_eq
+#print axioms FiniteCorners.isoPointsMod
+#print axioms FiniteCorners.linForm
+#print axioms FiniteCorners.linForm_add
+#print axioms FiniteCorners.linForm_const_mul
+#print axioms FiniteCorners.linForm_sub
+#print axioms FiniteCorners.mem_intBall_iff
+#print axioms FiniteCorners.projGroup
+#print axioms FiniteCorners.remForm
+#print axioms FiniteCorners.remForm_add
+#print axioms FiniteCorners.sqNorm
+#print axioms FiniteCorners.sqNorm_eq_zero_iff
+#print axioms FiniteCorners.sqNorm_nonneg
+#print axioms FiniteCorners.sqNorm_parallelogram
+#print axioms FiniteCorners.sqNorm_pos_of_ne_zero
+#print axioms FiniteCorners.sqNorm_sub_le_four_mul
+#print axioms FiniteCorners.unitCube
