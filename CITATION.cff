@@ -7,6 +7,7 @@ authors:
     given-names: Dylan
 date-released: 2026-12-01
 license: MIT
+doi: "10.5281/zenodo.24733799"
 repository-code: "https://github.com/dhrstrijker/finite-corners-diamond"
 abstract: >-
   Elementary lattice-transfer lower bounds for corner-free subsets of finite abelian
@@ -31,4 +32,5 @@ references:
       - family-names: Strijker
         given-names: Dylan
     year: 2026
+    doi: "10.5281/zenodo.24733795"
     repository-code: "https://github.com/dhrstrijker/corners-diamond"

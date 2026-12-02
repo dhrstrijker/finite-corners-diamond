@@ -1,6 +1,7 @@
 # FiniteCornersDiamond — Elementary $(2\sqrt{3})^n$ Corner-Free Sets in Finite Abelian Groups & Lean 4 Verification
 
 [![Verify FiniteCorners Lean 4 Proof](https://github.com/dhrstrijker/finite-corners-diamond/actions/workflows/verify.yml/badge.svg)](https://github.com/dhrstrijker/finite-corners-diamond/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733799.svg)](https://doi.org/10.5281/zenodo.24733799)
 
 > **Status & Transparency Notice**
 >
@@ -76,5 +77,5 @@ python3 verify/verify_finite_corners.py
 
 ## Companion Repository
 
-For the integer grid $[N]^2 = \{0, 1, \dots, N-1\}^2$, see our companion repository [**`corners-diamond`**](https://github.com/dhrstrijker/corners-diamond), which proves and formally verifies in Lean 4 an exact $\sqrt{2}$ improvement over Green (2021) and Hunter (2022):
+For the integer grid $[N]^2 = \{0, 1, \dots, N-1\}^2$, see our companion repository [**`corners-diamond`**](https://github.com/dhrstrijker/corners-diamond) (Zenodo DOI: [10.5281/zenodo.24733795](https://doi.org/10.5281/zenodo.24733795)), which proves and formally verifies in Lean 4 an exact $\sqrt{2}$ improvement over Green (2021) and Hunter (2022):
 $$r_\angle([N]^2) \;\ge\; \frac{1}{400000}\,\frac{N^2}{\log_2 N}\,2^{-2\sqrt{\log_2(4/3)}\sqrt{\log_2 N}} \qquad \bigl(2\sqrt{\log_2(4/3)} \approx 1.2885\bigr).$$

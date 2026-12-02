@@ -1,6 +1,6 @@
 # Specialist Review & Outreach Notes — `finite-corners-diamond`
 
-> **Note to author before sending:** Replace `[ZENODO_DOI_PLACEHOLDER]` once the Zenodo release is minted, and verify that GitHub Actions CI is green on `https://github.com/dhrstrijker/finite-corners-diamond`. Keep the tone modest and transparent: emphasize the Lean 4 kernel trust boundary and welcome pointers to any prior literature.
+> **Note to author before sending:** Zenodo DOIs (`10.5281/zenodo.24733799` and companion `10.5281/zenodo.24733795`) are minted and GitHub Actions CI is green on `https://github.com/dhrstrijker/finite-corners-diamond`. Keep the tone modest and transparent: emphasize the Lean 4 kernel trust boundary and welcome pointers to any prior literature.
 
 ---
 
@@ -27,8 +27,8 @@ Following up on the elementary Euclidean-ball / isolated-point construction for 
 
 **Transparency & trust boundary:** This preprint and repository were prepared with AI assistance, are not yet peer-reviewed, and are still undergoing my own final human verification. The formal theorems pinned in `lean/Statements.lean` are purely Lean 4 kernel-verified (depending only on the Lean 4 kernel, Mathlib, and inspecting the two-line `CornerFreeGroup` definition in `Defs.lean`), whereas the sharper $25500\,n^{5/2}$ bound, odd $n$, general $G$, and NOF corollary in `paper/main.pdf` are pen-and-paper arguments checked by `verify/verify_finite_corners.py` and remain subject to human review.
 
-Repository: https://github.com/dhrstrijker/finite-corners-diamond (Zenodo DOI: `[ZENODO_DOI_PLACEHOLDER]`)
-Companion $[N]^2$ repository: https://github.com/dhrstrijker/corners-diamond
+Repository: https://github.com/dhrstrijker/finite-corners-diamond (Zenodo DOI: https://doi.org/10.5281/zenodo.24733799)
+Companion $[N]^2$ repository: https://github.com/dhrstrijker/corners-diamond (Zenodo DOI: https://doi.org/10.5281/zenodo.24733795)
 
 I would be very grateful for any feedback — especially if you spot any gap in the pen-and-paper half-cube proof or know of prior work reaching rate $2\sqrt{3}$ in $\mathbb{F}_2^n$ or $(\sqrt{3}/2)m^2$ in $\mathbb{Z}_m^n$.
 
@@ -64,7 +64,7 @@ I am writing to share a short, elementary preprint that improves the known asymp
 - **Lean 4 verification (`FiniteCorners`, Theorem 1.3):** An alternative Voronoi-free, zero-coprimality isolated-point proof for even dimensions $n = 2\ell \ge 4$ (with weaker polynomial factor $2120000\,(2\ell)^4$) is formally verified end-to-end in Lean 4.33.1 + Mathlib and replayed through `leanchecker`, including explicit FunSearch-beating theorems over $\mathbb{F}_2^{2\ell}$ and $\mathbb{F}_3^{2\ell}$.
 - **Scope & transparency:** Our construction is non-explicit (two averaging steps), overtakes $137^{n/4}$ only asymptotically (from $n = 2496$ uniformly, or $n = 2331$ with a Chebyshev refinement), and leaves $\Theta(H_{\mathrm{cor},\mathbb{F}_2}) < 4$ open. (In Section 4 we also note exact small-dimension values $M_2(\mathbb{F}_2^2)=11$ and $M_2(\mathbb{F}_2^3)=39$, confirming CFTZ's $\beta$ lower bounds at $n=2,3$ are tight.) Full disclosure: this work was prepared with AI assistance, is not yet peer-reviewed, and is still undergoing final human review; the formal Lean 4 theorems in `lean/Statements.lean` are purely kernel-verified, while the pen-and-paper $n^{5/2}$ bound and NOF corollary in `paper/main.pdf` remain subject to human review.
 
-Repository: https://github.com/dhrstrijker/finite-corners-diamond (Zenodo DOI: `[ZENODO_DOI_PLACEHOLDER]`)
+Repository: https://github.com/dhrstrijker/finite-corners-diamond (Zenodo DOI: https://doi.org/10.5281/zenodo.24733799)
 
 I would greatly appreciate any comments, corrections, or pointers to related work in the communication complexity literature.
 
@@ -93,7 +93,7 @@ I hope this message finds you well. Inspired in part by FunSearch's remarkable c
 - **Lean 4 kernel verification (`FiniteCorners`, Theorem 1.3):** An end-to-end Voronoi-free proof for even dimensions $n = 2\ell \ge 4$ is formally verified in Lean 4.33.1 + Mathlib (`leanchecker`-replayed, zero `sorry`), including explicit theorems `beats_funsearch_f2` and `beats_funsearch_f3`.
 - **Transparency:** This repository and preprint were prepared with AI assistance, are not yet peer-reviewed, and are still undergoing final human review; the formal Lean 4 theorems in `lean/Statements.lean` depend only on the Lean 4 kernel, Mathlib, and the two-line `CornerFreeGroup` definition, while the pen-and-paper $n^{5/2}$ bound remains subject to human review.
 
-Repository: https://github.com/dhrstrijker/finite-corners-diamond (Zenodo DOI: `[ZENODO_DOI_PLACEHOLDER]`)
+Repository: https://github.com/dhrstrijker/finite-corners-diamond (Zenodo DOI: https://doi.org/10.5281/zenodo.24733799)
 
 I would be very grateful for any comments or pointers to related work.
 
